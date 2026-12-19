@@ -35,11 +35,11 @@ Football-match analysis pipeline for detection, tracking, team assignment, camer
 
 ### Published / accepted
 
-- M. M. Raza, **Imran Ali Soomro**, W. U. Khan, M. Q. Iqbal, “Generative Artificial Intelligence in Software Engineering: Redefining Programming Paradigms and Development Practices,” *Spectrum of Engineering Sciences*, 3(10), 335–348, 2025.
 - T. A. Arain, P. C. Zhang, S. Mazhar, Q. Meng, **Imran Ali Soomro**, “Attention-guided multi-feature fusion hybrid architecture for person re-identification in smart surveillance systems,” *Image and Vision Computing* (Elsevier), 2026. DOI: [10.1016/j.imavis.2026.106014](https://doi.org/10.1016/j.imavis.2026.106014)
 - **Imran Ali Soomro**, A. Habib, S. Abbas, M. H. Zahoor, T. A. Arain, “R-DCRNet: Recurrent Daily-Context Residual Refinement for Multi-Step Cloud CPU Utilisation Forecasting,” *Computing* (Springer), 108(12), article 177, 2026. DOI: [10.1007/s00607-026-01770-6](https://doi.org/10.1007/s00607-026-01770-6)
 - S. Mazhar, T. A. Arain, B. Mazhar, M. Ali, **Imran Ali Soomro**, R. B. Baloch, “Beyond Accuracy: A Structured Uncertainty Perspective on Robust Occluded Person Re-Identification,” *Neurocomputing* (Elsevier), 2026. DOI: [10.1016/j.neucom.2026.135867](https://doi.org/10.1016/j.neucom.2026.135867)
 - A. Habib, **Imran Ali Soomro**, S. Narejo, Z. Baloch, S. Talpur, “A Controlled Comparison of Factorised and Monolithic Models for Correcting Predicted Regions in Glioma Segmentation After Treatment,” *Discover Computer Vision*, 1(1), article 18, 2026. DOI: [10.1007/s44584-026-00021-w](https://doi.org/10.1007/s44584-026-00021-w)
+- M. M. Raza, **Imran Ali Soomro**, W. U. Khan, M. Q. Iqbal, “Generative Artificial Intelligence in Software Engineering: Redefining Programming Paradigms and Development Practices,” *Spectrum of Engineering Sciences*, 3(10), 335–348, 2025.
 
 ### Under review
 
