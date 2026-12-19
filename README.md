@@ -1,3 +1,5 @@
+<img align="right" width="240" src="https://raw.githubusercontent.com/Imran-Ali-Soomro/Imran-Ali-Soomro.github.io/main/assets/profile-picture.png" alt="Imran Ali Soomro" />
+
 # Imran Ali Soomro
 
 **Machine Learning Researcher | M.S. Software Engineering Candidate, Hohai University**
