@@ -6,7 +6,7 @@ Welcome to my GitHub! I'm a machine learning researcher focused on the robustnes
 
 📍 Nanjing, China &nbsp;|&nbsp; ✉️ [isoomro179@gmail.com](mailto:isoomro179@gmail.com) &nbsp;|&nbsp; 📞 +86 151 9587 5706
 
-[🌐 Website](https://imran-ali-soomro.github.io/) &nbsp;|&nbsp; [🎓 Google Scholar](https://scholar.google.com/citations?hl=en&user=CCVxu5EAAAAJ) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/imran-ali-soomro-9732a81b8/) &nbsp;|&nbsp; [🔬 ResearchGate](https://www.researchgate.net/profile/Imran-Ali-Soomro-2)
+[🌐 Website](https://imran-ali-soomro.github.io/) &nbsp;|&nbsp; [🎓 Google Scholar](https://scholar.google.com/citations?hl=en&user=CCVxu5EAAAAJ) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/imran-ali-soomro-9732a81b8/) &nbsp;|&nbsp; [🔬 ResearchGate](https://www.researchgate.net/profile/Imran-Ali-Soomro-2) &nbsp;|&nbsp; [🆔 ORCID](https://orcid.org/0009-0004-0833-6737)
 
 ---
 
@@ -193,6 +193,7 @@ Final grade: **A+** · Thesis: *HaptiCare — a VR-based therapy system* · **Be
 | **LinkedIn** | [Profile](https://www.linkedin.com/in/imran-ali-soomro-9732a81b8/) |
 | **Google Scholar** | [Profile](https://scholar.google.com/citations?hl=en&user=CCVxu5EAAAAJ) |
 | **ResearchGate** | [Profile](https://www.researchgate.net/profile/Imran-Ali-Soomro-2) |
+| **ORCID** | [0009-0004-0833-6737](https://orcid.org/0009-0004-0833-6737) |
 | **Phone** | +86 151 9587 5706 |
 | **Location** | 📍 Nanjing, China |
 
